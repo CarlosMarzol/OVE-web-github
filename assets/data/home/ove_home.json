@@ -1000,13 +1000,13 @@
         ]
       ],
       "anunciado": {
-        "period": "2026-10",
-        "period_label": "Octubre 2026",
-        "var_mensual_pct": 6.2,
-        "var_acumulada_pct": 245.5,
+        "period": "2026-11",
+        "period_label": "Noviembre 2026",
+        "var_mensual_pct": 3.7,
+        "var_acumulada_pct": 258.2,
         "status": "anuncio_pendiente_de_confirmacion_estadistica",
         "disclaimer": "Cifra anunciada por el BCV en su pagina principal, pendiente de confirmacion en la serie estadistica oficial descargable. No sustituye el dato oficial para facturacion, contabilidad o reportes legales.",
-        "checked_at": "2026-11-05T13:29:02Z",
+        "checked_at": "2026-12-02T11:47:40Z",
         "source_url": "https://www.bcv.org.ve/"
       }
     },
@@ -12249,5 +12249,5 @@
       "catalog": "/assets/data/unctad/catalog/unctad-catalog.json"
     }
   },
-  "version": "44d407e02d9417e9"
+  "version": "5fa74a403c0dc077"
 }
