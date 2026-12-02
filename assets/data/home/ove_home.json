@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "dataset_generated_at": "2026-12-01T02:16:47Z",
+  "dataset_generated_at": "2026-12-02T12:35:01Z",
   "indicators": {
     "pib": {
       "id": "pib_real_bcv",
@@ -12227,7 +12227,7 @@
     "fred": {
       "value": 407,
       "label": "series catalogadas",
-      "captured_at": "2026-11-24",
+      "captured_at": "2026-12-02",
       "catalog": "/assets/data/fred/catalog/fred-catalog.json"
     },
     "ine": {
@@ -12249,5 +12249,5 @@
       "catalog": "/assets/data/unctad/catalog/unctad-catalog.json"
     }
   },
-  "version": "5fa74a403c0dc077"
+  "version": "3da6465753b0759a"
 }
