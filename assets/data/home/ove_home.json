@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "dataset_generated_at": "2026-12-04T08:21:41Z",
+  "dataset_generated_at": "2026-12-05T21:51:14Z",
   "indicators": {
     "pib": {
       "id": "pib_real_bcv",
@@ -12215,7 +12215,7 @@
     "imf": {
       "value": "1980–2027",
       "label": "cobertura variable",
-      "captured_at": "2026-11-25",
+      "captured_at": "2026-12-05",
       "catalog": "/assets/data/imf/catalog/imf-catalog.json"
     },
     "ilo": {
@@ -12249,5 +12249,5 @@
       "catalog": "/assets/data/unctad/catalog/unctad-catalog.json"
     }
   },
-  "version": "724ae398f005f3cc"
+  "version": "86933a6b416e1627"
 }
