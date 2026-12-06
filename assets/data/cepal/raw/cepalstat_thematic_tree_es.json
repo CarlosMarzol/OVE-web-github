@@ -3,11 +3,11 @@
     "name": "uneclac cepalstat api",
     "version": "2.0.0",
     "success": true,
-    "machine": "p1",
+    "machine": "p2",
     "context": "public",
     "code": 200,
     "message": "",
-    "timestamp": 1795734280
+    "timestamp": 1796594241
   },
   "body": {
     "name": "Clasificación temática general",
@@ -218,6 +218,11 @@
                         "indicator_id": 4259
                       },
                       {
+                        "name": "Porcentaje de madres según condición indígena y edad simple",
+                        "order": 0,
+                        "indicator_id": 4260
+                      },
+                      {
                         "name": "Porcentaje de mujeres según condición de maternidad  por edad simple",
                         "order": 0,
                         "indicator_id": 2501
@@ -251,11 +256,6 @@
                         "name": "Porcentaje de madres según grupos de edad",
                         "order": 0,
                         "indicator_id": 4332
-                      },
-                      {
-                        "name": "Porcentaje de madres según condición indígena y edad simple",
-                        "order": 0,
-                        "indicator_id": 4260
                       },
                       {
                         "name": "Porcentaje de madres según edad simple",
@@ -2429,14 +2429,14 @@
                         "indicator_id": 1684
                       },
                       {
-                        "name": "Indice de precios al consumidor",
-                        "order": 0,
-                        "indicator_id": 365
-                      },
-                      {
                         "name": "Indice de precios al consumidor resto",
                         "order": 0,
                         "indicator_id": 4747
+                      },
+                      {
+                        "name": "Indice de precios al consumidor",
+                        "order": 0,
+                        "indicator_id": 365
                       },
                       {
                         "name": "Indice de precios al consumidor subyacente",
@@ -2642,14 +2642,14 @@
                         "indicator_id": 5674
                       },
                       {
-                        "name": "Productividad laboral (PIB a precios constantes de 2018 en dólares de Estados Unidos)",
-                        "order": 10,
-                        "indicator_id": 5556
+                        "name": "Productividad laboral (PIB a precios corrientes en dólares de Estados Unidos)",
+                        "order": 0,
+                        "indicator_id": 5638
                       },
                       {
-                        "name": "Productividad laboral (PIB a precios corrientes en dólares de Estados Unidos)",
-                        "order": 20,
-                        "indicator_id": 5638
+                        "name": "Productividad laboral (PIB a precios constantes de 2018 en dólares de Estados Unidos)",
+                        "order": 0,
+                        "indicator_id": 5556
                       }
                     ]
                   },
@@ -3760,11 +3760,6 @@
                         "indicator_id": 5737
                       },
                       {
-                        "name": "Máximo mensual de Anomalía de la Temperatura Superficial del Mar (SST Anomaly) por ecosistema coralino",
-                        "order": 30,
-                        "indicator_id": 5738
-                      },
-                      {
                         "name": "Máximo mensual de Hotspot de blanqueamiento coralino por ecosistema coralino",
                         "order": 40,
                         "indicator_id": 5739
@@ -3895,21 +3890,6 @@
                         "name": "Promedio mensual de Anomalía de la Temperatura Superficial del Mar (SST Anomaly)",
                         "order": 10,
                         "indicator_id": 5733
-                      },
-                      {
-                        "name": "Máximo mensual de Anomalía de la Temperatura Superficial del Mar (SST Anomaly)",
-                        "order": 20,
-                        "indicator_id": 5734
-                      },
-                      {
-                        "name": "Máximo mensual de Hotspot de blanqueamiento coralino",
-                        "order": 30,
-                        "indicator_id": 5735
-                      },
-                      {
-                        "name": "Máximo mensual de grados-semana de calentamiento (DHW, Degree heating Weeks)",
-                        "order": 40,
-                        "indicator_id": 5736
                       }
                     ]
                   }
@@ -6789,14 +6769,14 @@
                         "area_id": 1975,
                         "children": [
                           {
-                            "name": "Total de aguas residuales generadas (millones de m3 / año) EN_WWT_GEN",
-                            "order": 0,
-                            "indicator_id": 4345
-                          },
-                          {
                             "name": "Total de aguas residuales tratadas (millones de m3/ año) EN_WWT_TREAT",
                             "order": 0,
                             "indicator_id": 4344
+                          },
+                          {
+                            "name": "Total de aguas residuales generadas (millones de m3 / año) EN_WWT_GEN",
+                            "order": 0,
+                            "indicator_id": 4345
                           },
                           {
                             "name": "Proporción de aguas residuales tratadas, por actividad y localización (%) EN_WWT_TREATR",
@@ -8695,16 +8675,6 @@
                         "area_id": 2110,
                         "children": [
                           {
-                            "name": "Índice mundial de pérdida de alimentos AG_FLS_INDEX",
-                            "order": 0,
-                            "indicator_id": 4823
-                          },
-                          {
-                            "name": "Porcentaje de pérdida de alimentos (%) AG_FLS_PCT",
-                            "order": 0,
-                            "indicator_id": 4824
-                          },
-                          {
                             "name": "Desperdicios de alimentos per cápita (Kg) AG_FOOD_WST_PC",
                             "order": 0,
                             "indicator_id": 4362
@@ -8713,6 +8683,16 @@
                             "name": "Desperdicios de alimentos (toneladas) AG_FOOD_WST",
                             "order": 0,
                             "indicator_id": 4363
+                          },
+                          {
+                            "name": "Índice mundial de pérdida de alimentos AG_FLS_INDEX",
+                            "order": 0,
+                            "indicator_id": 4823
+                          },
+                          {
+                            "name": "Porcentaje de pérdida de alimentos (%) AG_FLS_PCT",
+                            "order": 0,
+                            "indicator_id": 4824
                           }
                         ]
                       }
@@ -9287,16 +9267,6 @@
                             "indicator_id": 4377
                           },
                           {
-                            "name": "Basura de playa procedente de fuentes terrestres nacionales que termina en la playa (%) EN_MAR_BEALIT_BP",
-                            "order": 0,
-                            "indicator_id": 4828
-                          },
-                          {
-                            "name": "Basura de playa procedente de fuentes terrestres nacionales que termina en la playa (Toneladas) EN_MAR_BEALIT_BV",
-                            "order": 0,
-                            "indicator_id": 4829
-                          },
-                          {
                             "name": "Basura en la playa procedente de fuentes terrestres nacionales que termina en el océano (%) EN_MAR_BEALIT_OP",
                             "order": 0,
                             "indicator_id": 4830
@@ -9305,6 +9275,16 @@
                             "name": "Basura de playa procedente de fuentes terrestres nacionales que termina en el océano (Toneladas) EN_MAR_BEALIT_OV",
                             "order": 0,
                             "indicator_id": 4831
+                          },
+                          {
+                            "name": "Basura de playa procedente de fuentes terrestres nacionales que termina en la playa (%) EN_MAR_BEALIT_BP",
+                            "order": 0,
+                            "indicator_id": 4828
+                          },
+                          {
+                            "name": "Basura de playa procedente de fuentes terrestres nacionales que termina en la playa (Toneladas) EN_MAR_BEALIT_BV",
+                            "order": 0,
+                            "indicator_id": 4829
                           },
                           {
                             "name": "Basura de playa exportada procedente de fuentes terrestres nacionales (toneladas) EN_MAR_BEALIT_EXP",
@@ -10227,6 +10207,16 @@
                         "area_id": 2219,
                         "children": [
                           {
+                            "name": "Proporción de la población satisfecha con su última experiencia en servicios públicos, servicios de salud (%) SP_PSR_SATIS_HLTH",
+                            "order": 0,
+                            "indicator_id": 5134
+                          },
+                          {
+                            "name": "Proporción de la población satisfecha con su última experiencia en servicios públicos, servicios de educación primaria (%) SP_PSR_SATIS_PRM",
+                            "order": 0,
+                            "indicator_id": 5135
+                          },
+                          {
                             "name": "Proporción de la población satisfecha con su última experiencia en servicios públicos, servicios gubernamentales (%) SP_PSR_SATIS_GOV",
                             "order": 0,
                             "indicator_id": 5136
@@ -10245,16 +10235,6 @@
                             "name": "Proporción de la población que dice que, en general, está satisfecha con la calidad de los servicios gubernamentales (%) SP_PSR_OSATIS_GOV",
                             "order": 0,
                             "indicator_id": 5139
-                          },
-                          {
-                            "name": "Proporción de la población satisfecha con su última experiencia en servicios públicos, servicios de salud (%) SP_PSR_SATIS_HLTH",
-                            "order": 0,
-                            "indicator_id": 5134
-                          },
-                          {
-                            "name": "Proporción de la población satisfecha con su última experiencia en servicios públicos, servicios de educación primaria (%) SP_PSR_SATIS_PRM",
-                            "order": 0,
-                            "indicator_id": 5135
                           },
                           {
                             "name": "Proporción de población satisfecha con su última experiencia con los servicios públicos, servicios de educación secundaria (%) SP_PSR_SATIS_SEC",
@@ -12038,16 +12018,6 @@
                     "indicator_id": 4412
                   },
                   {
-                    "name": "Población, por sexo según unidad territorial subnacional",
-                    "order": 0,
-                    "indicator_id": 4411
-                  },
-                  {
-                    "name": "Porcentaje de población migrante reciente de países fronterizos",
-                    "order": 0,
-                    "indicator_id": 4420
-                  },
-                  {
                     "name": "Porcentaje de población migrante recientes del resto del mundo",
                     "order": 0,
                     "indicator_id": 4422
@@ -12056,6 +12026,21 @@
                     "name": "Porcentaje de población migrante reciente",
                     "order": 0,
                     "indicator_id": 4423
+                  },
+                  {
+                    "name": "Población, por sexo según unidad territorial subnacional",
+                    "order": 0,
+                    "indicator_id": 4411
+                  },
+                  {
+                    "name": "Porcentaje de población migrante",
+                    "order": 0,
+                    "indicator_id": 4419
+                  },
+                  {
+                    "name": "Porcentaje de población migrante reciente de países fronterizos",
+                    "order": 0,
+                    "indicator_id": 4420
                   },
                   {
                     "name": "Población, por grupos de edad",
@@ -12081,11 +12066,6 @@
                     "name": "Porcentaje de población migrante del resto del mundo",
                     "order": 0,
                     "indicator_id": 4418
-                  },
-                  {
-                    "name": "Porcentaje de población migrante",
-                    "order": 0,
-                    "indicator_id": 4419
                   }
                 ]
               },
@@ -12211,11 +12191,6 @@
                         "indicator_id": 4435
                       },
                       {
-                        "name": "Porcentaje de hogares en viviendas de material convencional",
-                        "order": 0,
-                        "indicator_id": 4442
-                      },
-                      {
                         "name": "Porcentaje de población que tiene disponibilidad de computador",
                         "order": 0,
                         "indicator_id": 4441
@@ -12241,6 +12216,16 @@
                         "indicator_id": 4445
                       },
                       {
+                        "name": "Porcentaje de hogares en viviendas de material convencional",
+                        "order": 0,
+                        "indicator_id": 4442
+                      },
+                      {
+                        "name": "Porcentaje de personas que tiene disponibilidad de celular",
+                        "order": 0,
+                        "indicator_id": 4440
+                      },
+                      {
                         "name": "Uso de combustibles sólidos para cocinar",
                         "order": 0,
                         "indicator_id": 4433
@@ -12254,11 +12239,6 @@
                         "name": "Proporción de personas que tienen disponibilidad de luz en la vivienda",
                         "order": 0,
                         "indicator_id": 4436
-                      },
-                      {
-                        "name": "Porcentaje de personas que tiene disponibilidad de celular",
-                        "order": 0,
-                        "indicator_id": 4440
                       },
                       {
                         "name": "Porcentaje de personas que tiene disponibilidad de teléfono",
@@ -13108,6 +13088,11 @@
                         "indicator_id": 4950
                       },
                       {
+                        "name": "PANAMÁ Producto interno bruto (PIB) total anual por actividad económica a precios constantes en moneda nacional por área sub nacional",
+                        "order": 0,
+                        "indicator_id": 5038
+                      },
+                      {
                         "name": "BRASIL Producto interno bruto (PIB) total anual por actividad económica a precios constantes en moneda nacional por área sub nacional",
                         "order": 0,
                         "indicator_id": 5030
@@ -13116,11 +13101,6 @@
                         "name": "BRASIL Producto interno bruto (PIB) total anual por actividad económica por habitante a precios constantes en moneda nacional por área sub nacional",
                         "order": 0,
                         "indicator_id": 5035
-                      },
-                      {
-                        "name": "PANAMÁ Producto interno bruto (PIB) total anual por actividad económica a precios constantes en moneda nacional por área sub nacional",
-                        "order": 0,
-                        "indicator_id": 5038
                       },
                       {
                         "name": "ARGENTINA Producto interno bruto (PIB) total anual por actividad económica a precios corrientes en moneda nacional por área sub nacional",
@@ -14037,7 +14017,7 @@
                         "indicator_id": 5343
                       },
                       {
-                        "name": "Empresas de agrotech por número de empleados, regiones del mundo, 2023",
+                        "name": "Empresas de agrotech por número de empleados, regiones del mundo",
                         "order": 540,
                         "indicator_id": 5344
                       },
@@ -14057,7 +14037,7 @@
                         "indicator_id": 5348
                       },
                       {
-                        "name": "Empresas de edtech por número de empleados, regiones del mundo, 2023",
+                        "name": "Empresas de edtech por número de empleados, regiones del mundo",
                         "order": 590,
                         "indicator_id": 5349
                       },
@@ -14077,7 +14057,7 @@
                         "indicator_id": 5371
                       },
                       {
-                        "name": "Empresas de fintech por número de empleados, regiones del mundo, 2023",
+                        "name": "Empresas de fintech por número de empleados, regiones del mundo",
                         "order": 690,
                         "indicator_id": 5372
                       },
@@ -15416,9 +15396,9 @@
     ]
   },
   "footer": {
-    "records": 2879,
-    "elapsed_time": "3.80439",
-    "ip": "132.196.62.69",
+    "records": 2875,
+    "elapsed_time": "3.87371",
+    "ip": "20.118.29.20",
     "query": "http://api-cepalstat.cepal.org/cepalstat/api/v1/thematic-tree?lang=es&format=json"
   }
 }

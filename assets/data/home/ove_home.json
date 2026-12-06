@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "dataset_generated_at": "2026-12-05T21:51:14Z",
+  "dataset_generated_at": "2026-12-06T23:25:53Z",
   "indicators": {
     "pib": {
       "id": "pib_real_bcv",
@@ -12237,9 +12237,9 @@
       "catalog": "/assets/data/ine/catalog/ine-catalog.json"
     },
     "cepal": {
-      "value": 140512,
+      "value": 154950,
       "label": "registros",
-      "captured_at": "2026-11-26",
+      "captured_at": "2026-12-06",
       "catalog": "/assets/data/cepal/catalog/cepal-catalog.json"
     },
     "unctad": {
@@ -12249,5 +12249,5 @@
       "catalog": "/assets/data/unctad/catalog/unctad-catalog.json"
     }
   },
-  "version": "86933a6b416e1627"
+  "version": "a28c0080e7fdaa3b"
 }
