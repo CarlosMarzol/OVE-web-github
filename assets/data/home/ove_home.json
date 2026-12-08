@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "dataset_generated_at": "2026-12-06T23:25:53Z",
+  "dataset_generated_at": "2026-12-08T02:07:44Z",
   "indicators": {
     "pib": {
       "id": "pib_real_bcv",
@@ -12209,7 +12209,7 @@
     "world-bank": {
       "value": 5214,
       "label": "registros",
-      "captured_at": "2026-12-01",
+      "captured_at": "2026-12-08",
       "catalog": "/assets/data/world-bank/catalog/world-bank-catalog.json"
     },
     "imf": {
@@ -12249,5 +12249,5 @@
       "catalog": "/assets/data/unctad/catalog/unctad-catalog.json"
     }
   },
-  "version": "a28c0080e7fdaa3b"
+  "version": "db14f73f8e5173b1"
 }
