@@ -2,24 +2,24 @@
   "metadatos": {
     "Organización": "Observatorio Venezolano de Economía",
     "Dataset": "OIT - ILOSTAT - Venezuela",
-    "Fecha generación": "2026-12-04",
+    "Fecha generación": "2026-12-11",
     "Fuente": "OIT - ILOSTAT bulk API",
     "País": "Venezuela",
     "Número de frecuencias": 3,
     "Número de indicadores": 567,
-    "Número de registros": 1103730
+    "Número de registros": 1105386
   },
   "frecuencias": [
     {
       "Frecuencia": "Anual",
       "Código frecuencia": "A",
       "Indicadores": 560,
-      "Registros": 688820,
+      "Registros": 690476,
       "Primer periodo": "1961",
       "Último periodo": "2030",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz",
       "Fuente URL": "https://rplumber.ilo.org/data/ref_area?format=.csv.gz&id=VEN_A",
-      "Tamaño bytes": 4631967
+      "Tamaño bytes": 4561958
     },
     {
       "Frecuencia": "Trimestral",
@@ -30,7 +30,7 @@
       "Último periodo": "2026Q3",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_trimestral.csv.gz",
       "Fuente URL": "https://rplumber.ilo.org/data/ref_area?format=.csv.gz&id=VEN_Q",
-      "Tamaño bytes": 2777180
+      "Tamaño bytes": 2718878
     },
     {
       "Frecuencia": "Mensual",
@@ -41,7 +41,7 @@
       "Último periodo": "2026M10",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_mensual.csv.gz",
       "Fuente URL": "https://rplumber.ilo.org/data/ref_area?format=.csv.gz&id=VEN_M",
-      "Tamaño bytes": 96901
+      "Tamaño bytes": 94444
     }
   ],
   "catalogo": [
@@ -78,7 +78,7 @@
       "Último periodo": "2011",
       "Último periodo con dato": "2011",
       "Último valor disponible": 0.0,
-      "Última actualización OIT": "29/11/2026 07:54:06",
+      "Última actualización OIT": "07/12/2026 07:02:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -554,17 +554,17 @@
       "País": "Venezuela",
       "Frecuencia": "Anual",
       "Código indicador": "EAP_2EAP_SEX_AGE_NB",
-      "Indicador": "Fuerza de trabajo según sexo y edad -- Estimaciones modeladas de la OIT, Nov. 2025 (millares)",
+      "Indicador": "Fuerza de trabajo según sexo y edad -- Estimaciones modeladas de la OIT, Nov. 2026 (millares)",
       "Tema": "Fuerza de trabajo",
       "Base de datos": "Estimaciones Modeladas por la OIT (ILOEST)",
       "Dimensiones disponibles": "sexo, edad",
       "Número de series": 27,
-      "Número de registros": 1026,
+      "Número de registros": 1080,
       "Primer periodo": "1990",
-      "Último periodo": "2027",
-      "Último periodo con dato": "2027",
-      "Último valor disponible": 11326.332,
-      "Última actualización OIT": "02/12/2025 17:36:06",
+      "Último periodo": "2029",
+      "Último periodo con dato": "2029",
+      "Último valor disponible": 13473.445,
+      "Última actualización OIT": "04/12/2026 22:24:10",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -572,17 +572,17 @@
       "País": "Venezuela",
       "Frecuencia": "Anual",
       "Código indicador": "EAP_2WAP_SEX_AGE_RT",
-      "Indicador": "Tasa de participación en la fuerza de trabajo según sexo y edad -- Estimaciones modeladas de la OIT, Nov. 2025 (%)",
+      "Indicador": "Tasa de participación en la fuerza de trabajo según sexo y edad -- Estimaciones modeladas de la OIT, Nov. 2026 (%)",
       "Tema": "Fuerza de trabajo",
       "Base de datos": "Estimaciones Modeladas por la OIT (ILOEST)",
       "Dimensiones disponibles": "sexo, edad",
       "Número de series": 27,
-      "Número de registros": 1026,
+      "Número de registros": 1080,
       "Primer periodo": "1990",
-      "Último periodo": "2027",
-      "Último periodo con dato": "2027",
-      "Último valor disponible": 51.653,
-      "Última actualización OIT": "02/12/2025 17:36:06",
+      "Último periodo": "2029",
+      "Último periodo con dato": "2029",
+      "Último valor disponible": 60.122,
+      "Última actualización OIT": "04/12/2026 22:24:10",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -600,7 +600,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 4263.983,
-      "Última actualización OIT": "03/12/2026 07:13:04",
+      "Última actualización OIT": "06/12/2026 07:38:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -618,7 +618,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 4263.983,
-      "Última actualización OIT": "29/11/2026 08:31:18",
+      "Última actualización OIT": "06/12/2026 07:38:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -636,7 +636,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 53.376,
-      "Última actualización OIT": "03/12/2026 07:13:04",
+      "Última actualización OIT": "06/12/2026 07:38:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -654,7 +654,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 53.376,
-      "Última actualización OIT": "29/11/2026 08:31:18",
+      "Última actualización OIT": "06/12/2026 07:38:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -672,7 +672,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 66.407,
-      "Última actualización OIT": "03/12/2026 07:02:11",
+      "Última actualización OIT": "06/12/2026 06:54:08",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -726,7 +726,7 @@
       "Último periodo": "2020",
       "Último periodo con dato": "2020",
       "Último valor disponible": 59.884,
-      "Última actualización OIT": "29/11/2026 07:44:54",
+      "Última actualización OIT": "06/12/2026 07:27:30",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -762,7 +762,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 66.407,
-      "Última actualización OIT": "03/12/2026 07:02:11",
+      "Última actualización OIT": "06/12/2026 06:54:08",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -798,7 +798,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 15354.988,
-      "Última actualización OIT": "03/12/2026 07:02:11",
+      "Última actualización OIT": "06/12/2026 06:54:08",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -852,7 +852,7 @@
       "Último periodo": "2020",
       "Último periodo con dato": "2020",
       "Último valor disponible": 14654.357,
-      "Última actualización OIT": "29/11/2026 07:44:54",
+      "Última actualización OIT": "06/12/2026 07:27:30",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -888,7 +888,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 15354.988,
-      "Última actualización OIT": "03/12/2026 07:02:11",
+      "Última actualización OIT": "06/12/2026 06:54:08",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -2022,7 +2022,7 @@
       "Último periodo": "2024",
       "Último periodo con dato": "2024",
       "Último valor disponible": 130.0,
-      "Última actualización OIT": "03/12/2026 07:00:09",
+      "Última actualización OIT": "10/12/2026 07:00:07",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -2238,7 +2238,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 8184.32,
-      "Última actualización OIT": "03/12/2026 07:02:11",
+      "Última actualización OIT": "06/12/2026 06:54:08",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -2256,7 +2256,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 8184.32,
-      "Última actualización OIT": "29/11/2026 07:44:54",
+      "Última actualización OIT": "06/12/2026 07:01:47",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -2292,7 +2292,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 8184.32,
-      "Última actualización OIT": "29/11/2026 07:44:54",
+      "Última actualización OIT": "06/12/2026 07:01:47",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -2454,7 +2454,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 8184.32,
-      "Última actualización OIT": "03/12/2026 07:02:11",
+      "Última actualización OIT": "06/12/2026 06:54:08",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -2634,7 +2634,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 8184.32,
-      "Última actualización OIT": "29/11/2026 07:30:24",
+      "Última actualización OIT": "06/12/2026 06:54:08",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -2670,7 +2670,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 8184.32,
-      "Última actualización OIT": "29/11/2026 07:44:54",
+      "Última actualización OIT": "06/12/2026 07:01:47",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -2688,7 +2688,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 8184.32,
-      "Última actualización OIT": "24/11/2026 07:29:41",
+      "Última actualización OIT": "06/12/2026 07:01:47",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -2804,17 +2804,17 @@
       "País": "Venezuela",
       "Frecuencia": "Anual",
       "Código indicador": "EIP_2EET_SEX_NB",
-      "Indicador": "NINI: Jóvenes que no están ocupados, ni estudian ni reciben formación según sexo -- Estimaciones modeladas de la OIT, Nov. 2025 (millares)",
+      "Indicador": "NINI: Jóvenes que no están ocupados, ni estudian ni reciben formación según sexo -- Estimaciones modeladas de la OIT, Nov. 2026 (millares)",
       "Tema": "Desempleo y subutilización de la fuerza de trabajo",
       "Base de datos": "Estimaciones Modeladas por la OIT (ILOEST)",
       "Dimensiones disponibles": "sexo",
       "Número de series": 3,
-      "Número de registros": 69,
+      "Número de registros": 75,
       "Primer periodo": "2005",
-      "Último periodo": "2027",
-      "Último periodo con dato": "2027",
-      "Último valor disponible": 1268.899,
-      "Última actualización OIT": "02/12/2025 11:32:17",
+      "Último periodo": "2029",
+      "Último periodo con dato": "2029",
+      "Último valor disponible": 1449.684,
+      "Última actualización OIT": "04/12/2026 22:24:10",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -2822,17 +2822,17 @@
       "País": "Venezuela",
       "Frecuencia": "Anual",
       "Código indicador": "EIP_2EET_SEX_RT",
-      "Indicador": "Tasa de NINI: Proporción de jóvenes que no están ocupados, ni estudian ni reciben formación según sexo -- Estimaciones modeladas de la OIT, Nov. 2025 (%)",
+      "Indicador": "Tasa de NINI: Proporción de jóvenes que no están ocupados, ni estudian ni reciben formación según sexo -- Estimaciones modeladas de la OIT, Nov. 2026 (%)",
       "Tema": "Desempleo y subutilización de la fuerza de trabajo",
       "Base de datos": "Estimaciones Modeladas por la OIT (ILOEST)",
       "Dimensiones disponibles": "sexo",
       "Número de series": 3,
-      "Número de registros": 69,
+      "Número de registros": 75,
       "Primer periodo": "2005",
-      "Último periodo": "2027",
-      "Último periodo con dato": "2027",
-      "Último valor disponible": 23.988,
-      "Última actualización OIT": "02/12/2025 11:34:13",
+      "Último periodo": "2029",
+      "Último periodo con dato": "2029",
+      "Último valor disponible": 27.18,
+      "Última actualización OIT": "04/12/2026 22:24:10",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -2840,17 +2840,17 @@
       "País": "Venezuela",
       "Frecuencia": "Anual",
       "Código indicador": "EIP_2EIP_SEX_AGE_NB",
-      "Indicador": "Personas fuera de la fuerza de trabajo según sexo y edad -- Estimaciones modeladas de la OIT, Nov. 2025 (millares)",
+      "Indicador": "Personas fuera de la fuerza de trabajo según sexo y edad -- Estimaciones modeladas de la OIT, Nov. 2026 (millares)",
       "Tema": "Desempleo y subutilización de la fuerza de trabajo",
       "Base de datos": "Estimaciones Modeladas por la OIT (ILOEST)",
       "Dimensiones disponibles": "sexo, edad",
       "Número de series": 27,
-      "Número de registros": 1026,
+      "Número de registros": 1080,
       "Primer periodo": "1990",
-      "Último periodo": "2027",
-      "Último periodo con dato": "2027",
-      "Último valor disponible": 10601.347,
-      "Última actualización OIT": "02/12/2025 17:36:06",
+      "Último periodo": "2029",
+      "Último periodo con dato": "2029",
+      "Último valor disponible": 8936.845,
+      "Última actualización OIT": "04/12/2026 22:24:10",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -2858,17 +2858,17 @@
       "País": "Venezuela",
       "Frecuencia": "Anual",
       "Código indicador": "EIP_2WAP_SEX_AGE_RT",
-      "Indicador": "Tasa de inactividad según sexo y edad -- Estimaciones modeladas de la OIT, Nov. 2025 (%)",
+      "Indicador": "Tasa de inactividad según sexo y edad -- Estimaciones modeladas de la OIT, Nov. 2026 (%)",
       "Tema": "Desempleo y subutilización de la fuerza de trabajo",
       "Base de datos": "Estimaciones Modeladas por la OIT (ILOEST)",
       "Dimensiones disponibles": "sexo, edad",
       "Número de series": 27,
-      "Número de registros": 1026,
+      "Número de registros": 1080,
       "Primer periodo": "1990",
-      "Último periodo": "2027",
-      "Último periodo con dato": "2027",
-      "Último valor disponible": 48.347,
-      "Última actualización OIT": "02/12/2025 17:36:06",
+      "Último periodo": "2029",
+      "Último periodo con dato": "2029",
+      "Último valor disponible": 39.878,
+      "Última actualización OIT": "04/12/2026 22:24:10",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -2886,7 +2886,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 1835.529,
-      "Última actualización OIT": "29/11/2026 08:31:18",
+      "Última actualización OIT": "06/12/2026 07:38:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -2904,7 +2904,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 22.977,
-      "Última actualización OIT": "29/11/2026 08:31:18",
+      "Última actualización OIT": "06/12/2026 07:38:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -2922,7 +2922,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 3724.532,
-      "Última actualización OIT": "03/12/2026 07:13:04",
+      "Última actualización OIT": "06/12/2026 07:38:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -2940,7 +2940,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 3724.532,
-      "Última actualización OIT": "29/11/2026 08:31:18",
+      "Última actualización OIT": "06/12/2026 07:38:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -2958,7 +2958,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 46.624,
-      "Última actualización OIT": "03/12/2026 07:13:04",
+      "Última actualización OIT": "06/12/2026 07:38:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -2976,7 +2976,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 46.624,
-      "Última actualización OIT": "29/11/2026 08:31:18",
+      "Última actualización OIT": "06/12/2026 07:38:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -2994,7 +2994,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 33.593,
-      "Última actualización OIT": "03/12/2026 07:02:11",
+      "Última actualización OIT": "06/12/2026 06:54:08",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -3048,7 +3048,7 @@
       "Último periodo": "2020",
       "Último periodo con dato": "2020",
       "Último valor disponible": 40.116,
-      "Última actualización OIT": "29/11/2026 07:44:54",
+      "Última actualización OIT": "06/12/2026 07:27:30",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -3084,7 +3084,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 33.593,
-      "Última actualización OIT": "03/12/2026 07:02:11",
+      "Última actualización OIT": "06/12/2026 06:54:08",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -3156,7 +3156,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 1231.334,
-      "Última actualización OIT": "03/12/2026 07:02:11",
+      "Última actualización OIT": "06/12/2026 06:54:08",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -3174,7 +3174,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 22.847,
-      "Última actualización OIT": "03/12/2026 07:02:11",
+      "Última actualización OIT": "06/12/2026 06:54:08",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -3228,7 +3228,7 @@
       "Último periodo": "2020",
       "Último periodo con dato": "2020",
       "Último valor disponible": 1886.674,
-      "Última actualización OIT": "29/11/2026 07:44:54",
+      "Última actualización OIT": "06/12/2026 07:27:30",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -3246,7 +3246,7 @@
       "Último periodo": "2020",
       "Último periodo con dato": "2020",
       "Último valor disponible": 37.13,
-      "Última actualización OIT": "29/11/2026 07:44:54",
+      "Última actualización OIT": "06/12/2026 07:27:30",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -3318,7 +3318,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 7767.628,
-      "Última actualización OIT": "03/12/2026 07:02:11",
+      "Última actualización OIT": "06/12/2026 06:54:08",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -3372,7 +3372,7 @@
       "Último periodo": "2020",
       "Último periodo con dato": "2020",
       "Último valor disponible": 9816.928,
-      "Última actualización OIT": "29/11/2026 07:44:54",
+      "Última actualización OIT": "06/12/2026 07:27:30",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -3408,7 +3408,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 7767.628,
-      "Última actualización OIT": "03/12/2026 07:02:11",
+      "Última actualización OIT": "06/12/2026 06:54:08",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -3452,17 +3452,17 @@
       "País": "Venezuela",
       "Frecuencia": "Anual",
       "Código indicador": "EMP_2EMP_AGE_STE_NB",
-      "Indicador": "Ocupación según edad y situación en la ocupación -- Estimaciones modeladas de la OIT, Nov. 2025 (millares)",
+      "Indicador": "Ocupación según edad y situación en la ocupación -- Estimaciones modeladas de la OIT, Nov. 2026 (millares)",
       "Tema": "Ocupación",
       "Base de datos": "Estimaciones Modeladas por la OIT (ILOEST)",
       "Dimensiones disponibles": "edad, situación en el empleo",
       "Número de series": 24,
-      "Número de registros": 840,
+      "Número de registros": 864,
       "Primer periodo": "1991",
-      "Último periodo": "2025",
-      "Último periodo con dato": "2025",
-      "Último valor disponible": 10528.335,
-      "Última actualización OIT": "02/12/2025 18:16:04",
+      "Último periodo": "2026",
+      "Último periodo con dato": "2026",
+      "Último valor disponible": 12264.81,
+      "Última actualización OIT": "04/12/2026 22:24:10",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -3470,7 +3470,7 @@
       "País": "Venezuela",
       "Frecuencia": "Anual",
       "Código indicador": "EMP_2EMP_SEX_AGE_CLA_NB",
-      "Indicador": "Ocupación según sexo, edad y clase económica -- Estimaciones modeladas de la OIT, Nov. 2025 (millares)",
+      "Indicador": "Ocupación según sexo, edad y clase económica -- Estimaciones modeladas de la OIT, Nov. 2026 (millares)",
       "Tema": "Pobreza laboral",
       "Base de datos": "Estimaciones Modeladas por la OIT (ILOEST)",
       "Dimensiones disponibles": "sexo, edad, clase económica",
@@ -3479,8 +3479,8 @@
       "Primer periodo": "1991",
       "Último periodo": "2025",
       "Último periodo con dato": "2025",
-      "Último valor disponible": 10528.334,
-      "Última actualización OIT": "02/12/2025 18:16:04",
+      "Último valor disponible": 12118.709,
+      "Última actualización OIT": "04/12/2026 22:24:10",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -3488,17 +3488,17 @@
       "País": "Venezuela",
       "Frecuencia": "Anual",
       "Código indicador": "EMP_2EMP_SEX_AGE_NB",
-      "Indicador": "Ocupación según sexo y edad -- Estimaciones modeladas de la OIT, Nov. 2025 (millares)",
+      "Indicador": "Ocupación según sexo y edad -- Estimaciones modeladas de la OIT, Nov. 2026 (millares)",
       "Tema": "Ocupación",
       "Base de datos": "Estimaciones Modeladas por la OIT (ILOEST)",
       "Dimensiones disponibles": "sexo, edad",
       "Número de series": 9,
-      "Número de registros": 333,
+      "Número de registros": 351,
       "Primer periodo": "1991",
-      "Último periodo": "2027",
-      "Último periodo con dato": "2027",
-      "Último valor disponible": 10677.03,
-      "Última actualización OIT": "02/12/2025 13:33:47",
+      "Último periodo": "2029",
+      "Último periodo con dato": "2029",
+      "Último valor disponible": 12639.169,
+      "Última actualización OIT": "04/12/2026 22:24:10",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -3506,17 +3506,17 @@
       "País": "Venezuela",
       "Frecuencia": "Anual",
       "Código indicador": "EMP_2EMP_SEX_ECO_NB",
-      "Indicador": "Ocupación según sexo y actividad económica -- Estimaciones modeladas de la OIT, Nov. 2025 (millares)",
+      "Indicador": "Ocupación según sexo y actividad económica -- Estimaciones modeladas de la OIT, Nov. 2026 (millares)",
       "Tema": "Ocupación",
       "Base de datos": "Estimaciones Modeladas por la OIT (ILOEST)",
       "Dimensiones disponibles": "sexo, actividad económica",
-      "Número de series": 81,
-      "Número de registros": 2835,
+      "Número de series": 102,
+      "Número de registros": 3672,
       "Primer periodo": "1991",
-      "Último periodo": "2025",
-      "Último periodo con dato": "2025",
-      "Último valor disponible": 10528.336,
-      "Última actualización OIT": "04/03/2026 07:40:00",
+      "Último periodo": "2026",
+      "Último periodo con dato": "2026",
+      "Último valor disponible": 12264.81,
+      "Última actualización OIT": "04/12/2026 22:24:10",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -3524,17 +3524,17 @@
       "País": "Venezuela",
       "Frecuencia": "Anual",
       "Código indicador": "EMP_2EMP_SEX_OCU_NB",
-      "Indicador": "Ocupación según sexo y ocupación -- Estimaciones modeladas de la OIT, Nov. 2025 (millares)",
+      "Indicador": "Ocupación según sexo y ocupación -- Estimaciones modeladas de la OIT, Nov. 2026 (millares)",
       "Tema": "Ocupación",
       "Base de datos": "Estimaciones Modeladas por la OIT (ILOEST)",
       "Dimensiones disponibles": "sexo, ocupación",
-      "Número de series": 27,
-      "Número de registros": 945,
+      "Número de series": 39,
+      "Número de registros": 1404,
       "Primer periodo": "1991",
-      "Último periodo": "2025",
-      "Último periodo con dato": "2025",
-      "Último valor disponible": 10528.334,
-      "Última actualización OIT": "04/03/2026 06:48:58",
+      "Último periodo": "2026",
+      "Último periodo con dato": "2026",
+      "Último valor disponible": 12264.81,
+      "Última actualización OIT": "09/12/2026 16:12:13",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -3542,17 +3542,17 @@
       "País": "Venezuela",
       "Frecuencia": "Anual",
       "Código indicador": "EMP_2EMP_SEX_STE_NB",
-      "Indicador": "Ocupación según sexo y situación en la ocupación -- Estimaciones modeladas de la OIT, Nov. 2025 (millares)",
+      "Indicador": "Ocupación según sexo y situación en la ocupación -- Estimaciones modeladas de la OIT, Nov. 2026 (millares)",
       "Tema": "Ocupación",
       "Base de datos": "Estimaciones Modeladas por la OIT (ILOEST)",
       "Dimensiones disponibles": "sexo, situación en el empleo",
       "Número de series": 24,
-      "Número de registros": 840,
+      "Número de registros": 864,
       "Primer periodo": "1991",
-      "Último periodo": "2025",
-      "Último periodo con dato": "2025",
-      "Último valor disponible": 10528.335,
-      "Última actualización OIT": "02/12/2025 17:36:06",
+      "Último periodo": "2026",
+      "Último periodo con dato": "2026",
+      "Último valor disponible": 12264.81,
+      "Última actualización OIT": "04/12/2026 22:24:10",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -3614,17 +3614,17 @@
       "País": "Venezuela",
       "Frecuencia": "Anual",
       "Código indicador": "EMP_2WAP_SEX_AGE_RT",
-      "Indicador": "Razón ocupación-población en edad de trabajar según sexo y edad -- Estimaciones modeladas de la OIT, Nov. 2025 (%)",
+      "Indicador": "Razón ocupación-población en edad de trabajar según sexo y edad -- Estimaciones modeladas de la OIT, Nov. 2026 (%)",
       "Tema": "Ocupación",
       "Base de datos": "Estimaciones Modeladas por la OIT (ILOEST)",
       "Dimensiones disponibles": "sexo, edad",
       "Número de series": 9,
-      "Número de registros": 333,
+      "Número de registros": 351,
       "Primer periodo": "1991",
-      "Último periodo": "2027",
-      "Último periodo con dato": "2027",
-      "Último valor disponible": 48.692,
-      "Última actualización OIT": "02/12/2025 13:33:47",
+      "Último periodo": "2029",
+      "Último periodo con dato": "2029",
+      "Último valor disponible": 56.399,
+      "Última actualización OIT": "04/12/2026 22:24:10",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -3660,7 +3660,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 3835.38,
-      "Última actualización OIT": "03/12/2026 07:13:04",
+      "Última actualización OIT": "06/12/2026 07:38:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -3696,7 +3696,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 3835.38,
-      "Última actualización OIT": "29/11/2026 08:31:18",
+      "Última actualización OIT": "06/12/2026 07:38:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -3732,7 +3732,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 3835.38,
-      "Última actualización OIT": "29/11/2026 08:31:18",
+      "Última actualización OIT": "06/12/2026 07:38:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -3750,7 +3750,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 3835.38,
-      "Última actualización OIT": "29/11/2026 08:31:18",
+      "Última actualización OIT": "06/12/2026 07:38:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -3786,7 +3786,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 48.011,
-      "Última actualización OIT": "03/12/2026 07:13:04",
+      "Última actualización OIT": "06/12/2026 07:38:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -3804,7 +3804,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 48.011,
-      "Última actualización OIT": "29/11/2026 08:31:18",
+      "Última actualización OIT": "06/12/2026 07:38:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -3822,7 +3822,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 63.056,
-      "Última actualización OIT": "03/12/2026 07:02:11",
+      "Última actualización OIT": "06/12/2026 06:54:08",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -3876,7 +3876,7 @@
       "Último periodo": "2020",
       "Último periodo con dato": "2020",
       "Último valor disponible": 55.377,
-      "Última actualización OIT": "29/11/2026 07:44:54",
+      "Última actualización OIT": "06/12/2026 07:27:30",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -3912,7 +3912,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 63.056,
-      "Última actualización OIT": "03/12/2026 07:02:11",
+      "Última actualización OIT": "06/12/2026 06:54:08",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -6108,7 +6108,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 12.687,
-      "Última actualización OIT": "29/11/2026 07:23:25",
+      "Última actualización OIT": "06/12/2026 06:51:07",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -6126,7 +6126,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 3114.434,
-      "Última actualización OIT": "29/11/2026 07:57:09",
+      "Última actualización OIT": "06/12/2026 07:36:04",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -6180,7 +6180,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 3114.434,
-      "Última actualización OIT": "29/11/2026 07:57:09",
+      "Última actualización OIT": "06/12/2026 07:36:04",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -6216,7 +6216,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 3114.434,
-      "Última actualización OIT": "29/11/2026 07:57:09",
+      "Última actualización OIT": "06/12/2026 07:36:04",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -6270,7 +6270,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 3114.434,
-      "Última actualización OIT": "29/11/2026 07:57:09",
+      "Última actualización OIT": "06/12/2026 07:36:04",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -6306,7 +6306,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 14580.285,
-      "Última actualización OIT": "29/11/2026 07:44:54",
+      "Última actualización OIT": "06/12/2026 07:27:30",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -6360,7 +6360,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 14580.285,
-      "Última actualización OIT": "03/12/2026 07:02:11",
+      "Última actualización OIT": "06/12/2026 06:54:08",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -6396,7 +6396,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 14580.285,
-      "Última actualización OIT": "29/11/2026 07:44:54",
+      "Última actualización OIT": "06/12/2026 07:01:47",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -6414,7 +6414,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 14580.285,
-      "Última actualización OIT": "29/11/2026 07:23:25",
+      "Última actualización OIT": "06/12/2026 06:51:07",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -6450,7 +6450,7 @@
       "Último periodo": "2020",
       "Último periodo con dato": "2020",
       "Último valor disponible": 13551.405,
-      "Última actualización OIT": "29/11/2026 07:44:54",
+      "Última actualización OIT": "06/12/2026 07:01:47",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -6486,7 +6486,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 14580.285,
-      "Última actualización OIT": "29/11/2026 07:44:54",
+      "Última actualización OIT": "06/12/2026 07:01:47",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -6630,7 +6630,7 @@
       "Último periodo": "2020",
       "Último periodo con dato": "2020",
       "Último valor disponible": 13551.405,
-      "Última actualización OIT": "29/11/2026 07:44:54",
+      "Última actualización OIT": "06/12/2026 07:27:30",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -6684,7 +6684,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 14580.285,
-      "Última actualización OIT": "03/12/2026 07:02:11",
+      "Última actualización OIT": "06/12/2026 06:54:08",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -6936,7 +6936,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 14580.285,
-      "Última actualización OIT": "29/11/2026 07:30:24",
+      "Última actualización OIT": "06/12/2026 06:54:08",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -6972,7 +6972,7 @@
       "Último periodo": "2020",
       "Último periodo con dato": "2020",
       "Último valor disponible": 13551.405,
-      "Última actualización OIT": "29/11/2026 07:44:54",
+      "Última actualización OIT": "06/12/2026 07:01:47",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -6990,7 +6990,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 14580.285,
-      "Última actualización OIT": "03/12/2026 07:02:11",
+      "Última actualización OIT": "06/12/2026 06:54:08",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -7026,7 +7026,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 14580.285,
-      "Última actualización OIT": "24/11/2026 07:34:33",
+      "Última actualización OIT": "06/12/2026 07:01:47",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -7170,7 +7170,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 14580.285,
-      "Última actualización OIT": "29/11/2026 07:44:54",
+      "Última actualización OIT": "06/12/2026 07:27:30",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -7314,7 +7314,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 14580.285,
-      "Última actualización OIT": "03/12/2026 07:02:11",
+      "Última actualización OIT": "06/12/2026 06:54:08",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -7350,7 +7350,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 14580.285,
-      "Última actualización OIT": "29/11/2026 07:44:54",
+      "Última actualización OIT": "06/12/2026 07:01:47",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -7368,7 +7368,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 14580.285,
-      "Última actualización OIT": "24/11/2026 07:34:33",
+      "Última actualización OIT": "06/12/2026 07:01:47",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -7404,7 +7404,7 @@
       "Último periodo": "2020",
       "Último periodo con dato": "2020",
       "Último valor disponible": 13551.405,
-      "Última actualización OIT": "29/11/2026 07:44:54",
+      "Última actualización OIT": "06/12/2026 07:27:30",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -7448,17 +7448,17 @@
       "País": "Venezuela",
       "Frecuencia": "Anual",
       "Código indicador": "GDP_205U_NOC_NB",
-      "Indicador": "Producción por trabajador, PIB en $ dólares constantes de 2015 US $ -- Estimaciones modeladas de la OIT, Nov. 2025",
+      "Indicador": "Producción por trabajador, PIB en $ dólares constantes de 2015 US $ -- Estimaciones modeladas de la OIT, Nov. 2026",
       "Tema": "Productividad laboral",
       "Base de datos": "Estimaciones Modeladas por la OIT (ILOEST)",
       "Dimensiones disponibles": "Producción por trabajador, PIB en $ dólares constantes de 2015 US $ (Estimaciones modeladas de la OIT)",
       "Número de series": 1,
-      "Número de registros": 37,
+      "Número de registros": 39,
       "Primer periodo": "1991",
-      "Último periodo": "2027",
-      "Último periodo con dato": "2027",
-      "Último valor disponible": 10899.16,
-      "Última actualización OIT": "02/12/2025 13:02:16",
+      "Último periodo": "2029",
+      "Último periodo con dato": "2029",
+      "Último valor disponible": 4752.13,
+      "Última actualización OIT": "04/12/2026 22:24:10",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -7466,17 +7466,17 @@
       "País": "Venezuela",
       "Frecuencia": "Anual",
       "Código indicador": "GDP_211P_NOC_NB",
-      "Indicador": "Producción por trabajador, PIB en $ dólares internacionales constantes de 2021 en PPA -- Estimaciones modeladas de la OIT, Nov. 2025",
+      "Indicador": "Producción por trabajador, PIB en $ dólares internacionales constantes de 2021 en PPA -- Estimaciones modeladas de la OIT, Nov. 2026",
       "Tema": "Productividad laboral",
       "Base de datos": "Estimaciones Modeladas por la OIT (ILOEST)",
       "Dimensiones disponibles": "Producción por trabajador, PIB en $ dólares internacionales constantes de 2021 en PPA (Estimaciones modeladas de la OIT)",
       "Número de series": 1,
-      "Número de registros": 37,
+      "Número de registros": 39,
       "Primer periodo": "1991",
-      "Último periodo": "2027",
-      "Último periodo con dato": "2027",
-      "Último valor disponible": 30624.63,
-      "Última actualización OIT": "02/12/2025 13:04:12",
+      "Último periodo": "2029",
+      "Último periodo con dato": "2029",
+      "Último valor disponible": 13295.84,
+      "Última actualización OIT": "04/12/2026 22:24:10",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -7502,17 +7502,17 @@
       "País": "Venezuela",
       "Frecuencia": "Anual",
       "Código indicador": "GDP_2TOT_NOC_NB",
-      "Indicador": "Producto Interno Bruto, en millones $ dólares internacionales constantes de 2021 en PPA -- Estimaciones modeladas de la OIT, Nov. 2025",
+      "Indicador": "Producto Interno Bruto, en millones $ dólares internacionales constantes de 2021 en PPA -- Estimaciones modeladas de la OIT, Nov. 2026",
       "Tema": "Productividad laboral",
       "Base de datos": "Estimaciones Modeladas por la OIT (ILOEST)",
       "Dimensiones disponibles": "Producto Interno Bruto, en millones $ dólares internacionales constantes de 2021 en PPA (Estimaciones modeladas de la OIT)",
       "Número de series": 1,
-      "Número de registros": 37,
+      "Número de registros": 39,
       "Primer periodo": "1991",
-      "Último periodo": "2027",
-      "Último periodo con dato": "2027",
-      "Último valor disponible": 326980.07,
-      "Última actualización OIT": "02/12/2025 13:08:14",
+      "Último periodo": "2029",
+      "Último periodo con dato": "2029",
+      "Último valor disponible": 168048.4,
+      "Última actualización OIT": "04/12/2026 22:24:10",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -8628,7 +8628,7 @@
       "Último periodo": "2002",
       "Último periodo con dato": "2002",
       "Último valor disponible": 31.0,
-      "Última actualización OIT": "03/12/2026 11:20:22",
+      "Última actualización OIT": "10/12/2026 16:42:49",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -8646,7 +8646,7 @@
       "Último periodo": "1997",
       "Último periodo con dato": "1997",
       "Último valor disponible": 57.5,
-      "Última actualización OIT": "03/12/2026 16:13:19",
+      "Última actualización OIT": "10/12/2026 16:46:19",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -8664,7 +8664,7 @@
       "Último periodo": "2012",
       "Último periodo con dato": "2012",
       "Último valor disponible": 320.0,
-      "Última actualización OIT": "03/12/2026 18:57:52",
+      "Última actualización OIT": "10/12/2026 16:47:45",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -8682,7 +8682,7 @@
       "Último periodo": "1997",
       "Último periodo con dato": "1997",
       "Último valor disponible": 57.5,
-      "Última actualización OIT": "03/12/2026 16:21:00",
+      "Última actualización OIT": "10/12/2026 16:46:00",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -8700,7 +8700,7 @@
       "Último periodo": "2002",
       "Último periodo con dato": "2002",
       "Último valor disponible": 2980.0,
-      "Última actualización OIT": "03/12/2026 16:07:45",
+      "Última actualización OIT": "10/12/2026 16:43:17",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -8718,7 +8718,7 @@
       "Último periodo": "2002",
       "Último periodo con dato": "2002",
       "Último valor disponible": 2980.0,
-      "Última actualización OIT": "03/12/2026 18:49:21",
+      "Última actualización OIT": "10/12/2026 16:47:25",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -8726,7 +8726,7 @@
       "País": "Venezuela",
       "Frecuencia": "Anual",
       "Código indicador": "LAC_XEES_ECO_NB",
-      "Indicador": "Costo de la mano de obra promedio por hora por asalariado según actividad económica - Discontinuado (moneda local)",
+      "Indicador": "Costo de la mano de obra promedio por hora por asalariado según actividad económica (moneda local)",
       "Tema": "Costo de la mano de obra",
       "Base de datos": "Precios, Costos y Conversiones de Moneda (PRICES)",
       "Dimensiones disponibles": "actividad económica",
@@ -8744,7 +8744,7 @@
       "País": "Venezuela",
       "Frecuencia": "Anual",
       "Código indicador": "LAC_XEES_NOC_NB",
-      "Indicador": "Costo de la mano de obra promedio por hora por asalariado - Discontinuado (moneda local)",
+      "Indicador": "Costo de la mano de obra promedio por hora por asalariado (moneda local)",
       "Tema": "Costo de la mano de obra",
       "Base de datos": "Precios, Costos y Conversiones de Moneda (PRICES)",
       "Dimensiones disponibles": "Costo de la mano de obra promedio por hora por asalariado - Discontinuado",
@@ -8790,7 +8790,7 @@
       "Último periodo": "2012",
       "Último periodo con dato": "2012",
       "Último valor disponible": 168.0,
-      "Última actualización OIT": "03/12/2026 10:59:16",
+      "Última actualización OIT": "10/12/2026 17:29:02",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -8808,7 +8808,7 @@
       "Último periodo": "2012",
       "Último periodo con dato": "2012",
       "Último valor disponible": 112.35,
-      "Última actualización OIT": "03/12/2026 10:59:54",
+      "Última actualización OIT": "10/12/2026 17:38:03",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -8826,7 +8826,7 @@
       "Último periodo": "2012",
       "Último periodo con dato": "2012",
       "Último valor disponible": 18874.0,
-      "Última actualización OIT": "03/12/2026 17:49:34",
+      "Última actualización OIT": "10/12/2026 17:37:07",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -8844,7 +8844,7 @@
       "Último periodo": "2012",
       "Último periodo con dato": "2012",
       "Último valor disponible": 353669.0,
-      "Última actualización OIT": "03/12/2026 11:00:12",
+      "Última actualización OIT": "10/12/2026 17:27:52",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -8924,17 +8924,17 @@
       "País": "Venezuela",
       "Frecuencia": "Anual",
       "Código indicador": "POP_2LDR_NOC_RT",
-      "Indicador": "Tasa de dependencia demográfica -- Estimaciones modeladas de la OIT, Nov. 2025",
+      "Indicador": "Tasa de dependencia demográfica -- Estimaciones modeladas de la OIT, Nov. 2026",
       "Tema": "Población",
       "Base de datos": "Estimaciones Modeladas por la OIT (ILOEST)",
       "Dimensiones disponibles": "Tasa de dependencia demográfica (estimaciones modeladas de la OIT",
       "Número de series": 1,
-      "Número de registros": 37,
+      "Número de registros": 39,
       "Primer periodo": "1991",
-      "Último periodo": "2027",
-      "Último periodo con dato": "2027",
-      "Último valor disponible": 1.693,
-      "Última actualización OIT": "02/12/2025 13:28:16",
+      "Último periodo": "2029",
+      "Último periodo con dato": "2029",
+      "Último valor disponible": 1.296,
+      "Última actualización OIT": "04/12/2026 22:24:10",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -9006,7 +9006,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 7988.515,
-      "Última actualización OIT": "03/12/2026 07:13:04",
+      "Última actualización OIT": "06/12/2026 07:38:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -9024,7 +9024,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 7988.515,
-      "Última actualización OIT": "29/11/2026 08:31:18",
+      "Última actualización OIT": "06/12/2026 07:38:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -9042,7 +9042,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 7988.515,
-      "Última actualización OIT": "29/11/2026 08:31:18",
+      "Última actualización OIT": "06/12/2026 07:38:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -9096,7 +9096,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 23122.616,
-      "Última actualización OIT": "03/12/2026 07:02:11",
+      "Última actualización OIT": "06/12/2026 06:54:08",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -9132,7 +9132,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 23122.616,
-      "Última actualización OIT": "29/11/2026 07:44:54",
+      "Última actualización OIT": "06/12/2026 07:01:47",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -9168,7 +9168,7 @@
       "Último periodo": "2020",
       "Último periodo con dato": "2020",
       "Último valor disponible": 24471.285,
-      "Última actualización OIT": "29/11/2026 07:44:54",
+      "Última actualización OIT": "06/12/2026 07:01:47",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -9186,7 +9186,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 23122.616,
-      "Última actualización OIT": "03/12/2026 07:02:11",
+      "Última actualización OIT": "06/12/2026 06:54:08",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -9222,7 +9222,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 23122.616,
-      "Última actualización OIT": "03/12/2026 07:02:11",
+      "Última actualización OIT": "06/12/2026 06:54:08",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -9240,7 +9240,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 23122.616,
-      "Última actualización OIT": "29/11/2026 07:44:54",
+      "Última actualización OIT": "06/12/2026 07:01:47",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -9293,8 +9293,8 @@
       "Primer periodo": "2000",
       "Último periodo": "2025",
       "Último periodo con dato": "2025",
-      "Último valor disponible": 29.503,
-      "Última actualización OIT": "03/12/2025 19:32:36",
+      "Último valor disponible": 35.359,
+      "Última actualización OIT": "06/12/2026 06:59:46",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -9325,12 +9325,12 @@
       "Base de datos": "Indicadores ODS del Mercado Laboral (ILOSDG)",
       "Dimensiones disponibles": "Indicador ODS 8.2.1: Tasa de crecimiento anual de la producción por trabajador, PIB en US dólares constantes 2015",
       "Número de series": 1,
-      "Número de registros": 28,
+      "Número de registros": 30,
       "Primer periodo": "2000",
-      "Último periodo": "2027",
-      "Último periodo con dato": "2027",
-      "Último valor disponible": 1.311,
-      "Última actualización OIT": "20/02/2026 18:50:06",
+      "Último periodo": "2029",
+      "Último periodo con dato": "2029",
+      "Último valor disponible": 2.863,
+      "Última actualización OIT": "06/12/2026 06:59:46",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -9384,7 +9384,7 @@
       "Último periodo": "2020",
       "Último periodo con dato": "2020",
       "Último valor disponible": 7.526,
-      "Última actualización OIT": "29/11/2026 07:41:05",
+      "Última actualización OIT": "06/12/2026 06:59:46",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -9402,7 +9402,7 @@
       "Último periodo": "2020",
       "Último periodo con dato": "2020",
       "Último valor disponible": 37.13,
-      "Última actualización OIT": "29/11/2026 07:41:05",
+      "Última actualización OIT": "06/12/2026 06:59:46",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -9456,7 +9456,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 10.816,
-      "Última actualización OIT": "29/11/2026 07:41:05",
+      "Última actualización OIT": "06/12/2026 06:59:46",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -9505,12 +9505,12 @@
       "Base de datos": "Indicadores ODS del Mercado Laboral (ILOSDG)",
       "Dimensiones disponibles": "Indicador ODS 8.2.1: Tasa de crecimiento anual de la producción por trabajador, PIB en dólares internacionales constantes, PPA 2021",
       "Número de series": 1,
-      "Número de registros": 28,
+      "Número de registros": 30,
       "Primer periodo": "2000",
-      "Último periodo": "2027",
-      "Último periodo con dato": "2027",
-      "Último valor disponible": 1.311,
-      "Última actualización OIT": "20/02/2026 09:49:06",
+      "Último periodo": "2029",
+      "Último periodo con dato": "2029",
+      "Último valor disponible": 2.863,
+      "Última actualización OIT": "06/12/2026 06:59:46",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -9528,7 +9528,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 32.758,
-      "Última actualización OIT": "29/11/2026 07:41:05",
+      "Última actualización OIT": "06/12/2026 06:59:46",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -9590,17 +9590,17 @@
       "País": "Venezuela",
       "Frecuencia": "Anual",
       "Código indicador": "UNE_2EAP_SEX_AGE_RT",
-      "Indicador": "Tasa de desocupación según sexo y edad -- Estimaciones modeladas de la OIT, Nov. 2025 (%)",
+      "Indicador": "Tasa de desocupación según sexo y edad -- Estimaciones modeladas de la OIT, Nov. 2026 (%)",
       "Tema": "Desempleo y subutilización de la fuerza de trabajo",
       "Base de datos": "Estimaciones Modeladas por la OIT (ILOEST)",
       "Dimensiones disponibles": "sexo, edad",
       "Número de series": 9,
-      "Número de registros": 333,
+      "Número de registros": 351,
       "Primer periodo": "1991",
-      "Último periodo": "2027",
-      "Último periodo con dato": "2027",
-      "Último valor disponible": 5.733,
-      "Última actualización OIT": "02/12/2025 13:33:47",
+      "Último periodo": "2029",
+      "Último periodo con dato": "2029",
+      "Último valor disponible": 6.192,
+      "Última actualización OIT": "04/12/2026 22:24:10",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -9608,17 +9608,17 @@
       "País": "Venezuela",
       "Frecuencia": "Anual",
       "Código indicador": "UNE_2UNE_SEX_AGE_NB",
-      "Indicador": "Desocupación según sexo y edad -- Estimaciones modeladas de la OIT, Nov. 2025 (millares)",
+      "Indicador": "Desocupación según sexo y edad -- Estimaciones modeladas de la OIT, Nov. 2026 (millares)",
       "Tema": "Desempleo y subutilización de la fuerza de trabajo",
       "Base de datos": "Estimaciones Modeladas por la OIT (ILOEST)",
       "Dimensiones disponibles": "sexo, edad",
       "Número de series": 9,
-      "Número de registros": 333,
+      "Número de registros": 351,
       "Primer periodo": "1991",
-      "Último periodo": "2027",
-      "Último periodo con dato": "2027",
-      "Último valor disponible": 649.301,
-      "Última actualización OIT": "02/12/2025 13:33:47",
+      "Último periodo": "2029",
+      "Último periodo con dato": "2029",
+      "Último valor disponible": 834.275,
+      "Última actualización OIT": "04/12/2026 22:24:10",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -9636,7 +9636,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 10.052,
-      "Última actualización OIT": "03/12/2026 07:13:04",
+      "Última actualización OIT": "06/12/2026 07:38:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -9654,7 +9654,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 10.052,
-      "Última actualización OIT": "29/11/2026 08:31:18",
+      "Última actualización OIT": "06/12/2026 07:38:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -9708,7 +9708,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 428.603,
-      "Última actualización OIT": "03/12/2026 07:13:04",
+      "Última actualización OIT": "06/12/2026 07:38:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -9726,7 +9726,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 428.603,
-      "Última actualización OIT": "29/11/2026 08:31:18",
+      "Última actualización OIT": "06/12/2026 07:38:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -9744,7 +9744,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 5.365,
-      "Última actualización OIT": "03/12/2026 07:13:04",
+      "Última actualización OIT": "06/12/2026 07:38:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -9762,7 +9762,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 5.365,
-      "Última actualización OIT": "29/11/2026 08:31:18",
+      "Última actualización OIT": "06/12/2026 07:38:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -9780,7 +9780,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 5.045,
-      "Última actualización OIT": "03/12/2026 07:02:11",
+      "Última actualización OIT": "06/12/2026 06:54:08",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -9834,7 +9834,7 @@
       "Último periodo": "2020",
       "Último periodo con dato": "2020",
       "Último valor disponible": 7.526,
-      "Última actualización OIT": "29/11/2026 07:44:54",
+      "Última actualización OIT": "06/12/2026 07:27:30",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -9870,7 +9870,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 5.045,
-      "Última actualización OIT": "03/12/2026 07:02:11",
+      "Última actualización OIT": "06/12/2026 06:54:08",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -9978,7 +9978,7 @@
       "Último periodo": "2020",
       "Último periodo con dato": "2020",
       "Último valor disponible": 1102.952,
-      "Última actualización OIT": "03/12/2026 07:02:11",
+      "Última actualización OIT": "06/12/2026 06:54:08",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -10032,7 +10032,7 @@
       "Último periodo": "2020",
       "Último periodo con dato": "2020",
       "Último valor disponible": 1102.952,
-      "Última actualización OIT": "29/11/2026 07:44:54",
+      "Última actualización OIT": "06/12/2026 07:27:30",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -10104,7 +10104,7 @@
       "Último periodo": "2017",
       "Último periodo con dato": "2017",
       "Último valor disponible": 774.703,
-      "Última actualización OIT": "03/12/2026 07:02:11",
+      "Última actualización OIT": "06/12/2026 06:54:08",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_anual.csv.gz"
     },
     {
@@ -10140,7 +10140,7 @@
       "Último periodo": "2026Q3",
       "Último periodo con dato": "2026Q3",
       "Último valor disponible": 44.9,
-      "Última actualización OIT": "29/11/2026 07:56:04",
+      "Última actualización OIT": "06/12/2026 07:35:04",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_trimestral.csv.gz"
     },
     {
@@ -10158,7 +10158,7 @@
       "Último periodo": "2026Q3",
       "Último periodo con dato": "2026Q3",
       "Último valor disponible": 518.79,
-      "Última actualización OIT": "29/11/2026 07:56:04",
+      "Última actualización OIT": "06/12/2026 07:35:04",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_trimestral.csv.gz"
     },
     {
@@ -10176,7 +10176,7 @@
       "Último periodo": "2026Q3",
       "Último periodo con dato": "2026Q3",
       "Último valor disponible": 637872189448502.0,
-      "Última actualización OIT": "03/12/2026 07:11:04",
+      "Última actualización OIT": "10/12/2026 07:05:04",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_trimestral.csv.gz"
     },
     {
@@ -10194,7 +10194,7 @@
       "Último periodo": "2013Q4",
       "Último periodo con dato": "2013Q4",
       "Último valor disponible": 64.597,
-      "Última actualización OIT": "30/11/2026 07:05:50",
+      "Última actualización OIT": "06/12/2026 07:32:33",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_trimestral.csv.gz"
     },
     {
@@ -10320,7 +10320,7 @@
       "Último periodo": "2013Q4",
       "Último periodo con dato": "2013Q4",
       "Último valor disponible": 13974.572,
-      "Última actualización OIT": "30/11/2026 07:05:50",
+      "Última actualización OIT": "06/12/2026 07:32:33",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_trimestral.csv.gz"
     },
     {
@@ -11508,7 +11508,7 @@
       "Último periodo": "2013Q4",
       "Último periodo con dato": "2013Q4",
       "Último valor disponible": 12938.366,
-      "Última actualización OIT": "30/11/2026 07:05:50",
+      "Última actualización OIT": "06/12/2026 07:32:33",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_trimestral.csv.gz"
     },
     {
@@ -11526,7 +11526,7 @@
       "Último periodo": "2013Q4",
       "Último periodo con dato": "2013Q4",
       "Último valor disponible": 12938.366,
-      "Última actualización OIT": "30/11/2026 07:05:50",
+      "Última actualización OIT": "06/12/2026 07:32:33",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_trimestral.csv.gz"
     },
     {
@@ -13362,7 +13362,7 @@
       "Último periodo": "2013Q4",
       "Último periodo con dato": "2013Q4",
       "Último valor disponible": 1036.206,
-      "Última actualización OIT": "30/11/2026 07:05:50",
+      "Última actualización OIT": "06/12/2026 07:32:33",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_trimestral.csv.gz"
     },
     {
@@ -13524,7 +13524,7 @@
       "Último periodo": "2026M10",
       "Último periodo con dato": "2026M10",
       "Último valor disponible": 6.19,
-      "Última actualización OIT": "29/11/2026 07:55:05",
+      "Última actualización OIT": "06/12/2026 07:34:10",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_mensual.csv.gz"
     },
     {
@@ -13542,7 +13542,7 @@
       "Último periodo": "2026M10",
       "Último periodo con dato": "2026M10",
       "Último valor disponible": 376.9,
-      "Última actualización OIT": "29/11/2026 07:55:05",
+      "Última actualización OIT": "06/12/2026 07:34:10",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_mensual.csv.gz"
     },
     {
@@ -13560,7 +13560,7 @@
       "Último periodo": "2026M10",
       "Último periodo con dato": "2026M10",
       "Último valor disponible": 733714624268084.0,
-      "Última actualización OIT": "29/11/2026 07:55:05",
+      "Última actualización OIT": "06/12/2026 07:34:10",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_mensual.csv.gz"
     },
     {
@@ -13578,7 +13578,7 @@
       "Último periodo": "2013M12",
       "Último periodo con dato": "2013M12",
       "Último valor disponible": 64.402,
-      "Última actualización OIT": "29/11/2026 07:46:08",
+      "Última actualización OIT": "06/12/2026 07:31:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_mensual.csv.gz"
     },
     {
@@ -13596,7 +13596,7 @@
       "Último periodo": "2013M12",
       "Último periodo con dato": "2013M12",
       "Último valor disponible": 13946.251,
-      "Última actualización OIT": "29/11/2026 07:46:08",
+      "Última actualización OIT": "06/12/2026 07:31:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_mensual.csv.gz"
     },
     {
@@ -13632,7 +13632,7 @@
       "Último periodo": "2013M12",
       "Último periodo con dato": "2013M12",
       "Último valor disponible": 8011.672,
-      "Última actualización OIT": "29/11/2026 07:46:08",
+      "Última actualización OIT": "06/12/2026 07:31:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_mensual.csv.gz"
     },
     {
@@ -13650,7 +13650,7 @@
       "Último periodo": "2013M12",
       "Último periodo con dato": "2013M12",
       "Último valor disponible": 35.598,
-      "Última actualización OIT": "29/11/2026 07:46:08",
+      "Última actualización OIT": "06/12/2026 07:31:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_mensual.csv.gz"
     },
     {
@@ -13668,7 +13668,7 @@
       "Último periodo": "2013M12",
       "Último periodo con dato": "2013M12",
       "Último valor disponible": 7708.598,
-      "Última actualización OIT": "29/11/2026 07:46:08",
+      "Última actualización OIT": "06/12/2026 07:31:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_mensual.csv.gz"
     },
     {
@@ -13686,7 +13686,7 @@
       "Último periodo": "2013M12",
       "Último periodo con dato": "2013M12",
       "Último valor disponible": 60.799,
-      "Última actualización OIT": "29/11/2026 07:46:08",
+      "Última actualización OIT": "06/12/2026 07:31:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_mensual.csv.gz"
     },
     {
@@ -13704,7 +13704,7 @@
       "Último periodo": "2013M12",
       "Último periodo con dato": "2013M12",
       "Último valor disponible": 13165.887,
-      "Última actualización OIT": "29/11/2026 07:46:08",
+      "Última actualización OIT": "06/12/2026 07:31:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_mensual.csv.gz"
     },
     {
@@ -13722,7 +13722,7 @@
       "Último periodo": "2013M12",
       "Último periodo con dato": "2013M12",
       "Último valor disponible": 13165.887,
-      "Última actualización OIT": "29/11/2026 07:46:08",
+      "Última actualización OIT": "06/12/2026 07:31:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_mensual.csv.gz"
     },
     {
@@ -13740,7 +13740,7 @@
       "Último periodo": "2013M12",
       "Último periodo con dato": "2013M12",
       "Último valor disponible": 21654.849,
-      "Última actualización OIT": "29/11/2026 07:46:08",
+      "Última actualización OIT": "06/12/2026 07:31:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_mensual.csv.gz"
     },
     {
@@ -13758,7 +13758,7 @@
       "Último periodo": "2013M12",
       "Último periodo con dato": "2013M12",
       "Último valor disponible": 5.596,
-      "Última actualización OIT": "30/11/2026 07:04:10",
+      "Última actualización OIT": "06/12/2026 07:31:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_mensual.csv.gz"
     },
     {
@@ -13776,7 +13776,7 @@
       "Último periodo": "2013M12",
       "Último periodo con dato": "2013M12",
       "Último valor disponible": 780.364,
-      "Última actualización OIT": "30/11/2026 07:04:10",
+      "Última actualización OIT": "06/12/2026 07:31:05",
       "Archivo datos comprimidos": "assets/data/ilo/csv/ove_oit_ilostat_venezuela_mensual.csv.gz"
     }
   ]
