@@ -2,13 +2,13 @@
   "metadatos": {
     "Organización": "Observatorio Venezolano de Economía",
     "Dataset": "INE Venezuela - catálogo de recursos oficiales",
-    "Fecha generación": "2026-12-10",
+    "Fecha generación": "2026-12-16",
     "Fuente": "INE Venezuela - Instituto Nacional de Estadística",
     "URL portal": "https://ine.gob.ve/",
     "País": "Venezuela",
-    "Número de recursos": 34,
+    "Número de recursos": 35,
     "Recursos tabulares": 0,
-    "Documentos": 34,
+    "Documentos": 35,
     "Hojas extraídas": 0,
     "Celdas con valor extraídas": 0,
     "Archivo valores CSV.GZ": "assets/data/ine/csv/ove_ine_venezuela_celdas_tabulares.csv.gz"
@@ -259,6 +259,19 @@
       "Mes publicación": "noviembre",
       "Archivo original": "ANUARIO-ESTADISTICO-DE-VENEZUELA-1955-1956.pdf",
       "URL fuente": "https://ine.gob.ve/wp-content/uploads/2026/11/ANUARIO-ESTADISTICO-DE-VENEZUELA-1955-1956.pdf",
+      "URL portal": "https://ine.gob.ve/"
+    },
+    {
+      "Fuente": "INE Venezuela - Instituto Nacional de Estadística",
+      "País": "Venezuela",
+      "Título": "Anuario Estadístico 1957-1963",
+      "Categoría": "Anuarios",
+      "Tipo de recurso": "Documento",
+      "Formato": "PDF",
+      "Año publicación": "2026",
+      "Mes publicación": "diciembre",
+      "Archivo original": "ANUARIO-ESTADISTICO-DE-VENEZUELA-1957-1963.pdf",
+      "URL fuente": "https://ine.gob.ve/wp-content/uploads/2026/12/ANUARIO-ESTADISTICO-DE-VENEZUELA-1957-1963.pdf",
       "URL portal": "https://ine.gob.ve/"
     },
     {
