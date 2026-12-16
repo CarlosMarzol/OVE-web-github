@@ -3,7 +3,7 @@ Agricultura y medio ambiente,258
 Ciencia y tecnología,95
 Demografía y población,763
 Economía,453
-"Industria, energía y construcción",181
+"Industria, energía y construcción",185
 Mercado laboral,824
 Servicios,98
 Nivel y condiciones de vida (IPC),633
@@ -26,7 +26,7 @@ Economía,Actividad económica,25
 Economía,Precios e inflación,66
 Economía,Sector externo y finanzas,362
 "Industria, energía y construcción",Industria manufacturera,14
-"Industria, energía y construcción",Energía e hidrocarburos,156
+"Industria, energía y construcción",Energía e hidrocarburos,160
 "Industria, energía y construcción",Construcción e infraestructura,11
 Mercado laboral,Empleo y desempleo,470
 Mercado laboral,Ingresos laborales,196
@@ -45,7 +45,7 @@ Estadísticas experimentales,Datos geoespaciales,0
 Estadísticas experimentales,Modelos y nowcasting,0
 
 fuente,indicadores_o_recursos
-CEPALSTAT - CEPAL,2072
+CEPALSTAT - CEPAL,2076
 OIT - ILOSTAT,763
 FRED - Federal Reserve Bank of St. Louis,407
 UNCTADstat - UNCTAD,99
