@@ -2,7 +2,7 @@
   "metadata": {
     "source": "Banco Mundial - World Development Indicators",
     "country": "Venezuela, RB",
-    "last_fetched_at": "2026-12-15",
+    "last_fetched_at": "2026-12-21",
     "status": "official_source"
   },
   "indicators": {
@@ -37,8 +37,8 @@
     "inflation_cpi": {
       "code": "FP.CPI.TOTL.ZG",
       "indicator": "Inflación anual de precios al consumidor",
-      "value": 254.948534781816,
-      "year": 2016,
+      "value": 252.040194942073,
+      "year": 2025,
       "source": "Banco Mundial - World Development Indicators"
     },
     "unemployment_total": {

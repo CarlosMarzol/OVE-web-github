@@ -2,7 +2,7 @@
   "metadata": {
     "title": "Indicadores clave de Venezuela",
     "description": "Series históricas descargables para el dashboard OVE de indicadores clave.",
-    "generated_at": "2026-12-17T18:36:46Z",
+    "generated_at": "2026-12-21T21:06:32Z",
     "records": 3025,
     "indicators": [
       "desempleo_total_wdi",
@@ -3798,7 +3798,7 @@
       "period": "1990",
       "date": "1990-01-01",
       "year": 1990,
-      "value": 48.6069521947752,
+      "value": 48.606952194775104,
       "unit": "US$ mil millones"
     },
     {
@@ -3902,7 +3902,7 @@
       "period": "1998",
       "date": "1998-01-01",
       "year": 1998,
-      "value": 91.3367632550597,
+      "value": 91.3367632550598,
       "unit": "US$ mil millones"
     },
     {
@@ -4084,7 +4084,7 @@
       "period": "2012",
       "date": "2012-01-01",
       "year": 2012,
-      "value": 371.846610182327,
+      "value": 372.04301075268796,
       "unit": "US$ mil millones"
     },
     {
@@ -4097,7 +4097,7 @@
       "period": "2013",
       "date": "2013-01-01",
       "year": 2013,
-      "value": 258.51239629771396,
+      "value": 258.474576271186,
       "unit": "US$ mil millones"
     },
     {
@@ -4110,7 +4110,7 @@
       "period": "2014",
       "date": "2014-01-01",
       "year": 2014,
-      "value": 214.83875502196398,
+      "value": 214.732142857143,
       "unit": "US$ mil millones"
     },
     {
@@ -4123,7 +4123,7 @@
       "period": "2015",
       "date": "2015-01-01",
       "year": 2015,
-      "value": 125.249941853534,
+      "value": 125.29550827423199,
       "unit": "US$ mil millones"
     },
     {
@@ -4136,7 +4136,7 @@
       "period": "2016",
       "date": "2016-01-01",
       "year": 2016,
-      "value": 112.948035494959,
+      "value": 112.893081761006,
       "unit": "US$ mil millones"
     },
     {
@@ -4149,7 +4149,7 @@
       "period": "2017",
       "date": "2017-01-01",
       "year": 2017,
-      "value": 115.892475742789,
+      "value": 116.0,
       "unit": "US$ mil millones"
     },
     {
@@ -4331,7 +4331,7 @@
       "period": "1965",
       "date": "1965-01-01",
       "year": 1965,
-      "value": 869.041067890496,
+      "value": 869.041067890497,
       "unit": "US$"
     },
     {
@@ -4942,7 +4942,7 @@
       "period": "2012",
       "date": "2012-01-01",
       "year": 2012,
-      "value": 12582.0125686037,
+      "value": 12588.6580895715,
       "unit": "US$"
     },
     {
@@ -4955,7 +4955,7 @@
       "period": "2013",
       "date": "2013-01-01",
       "year": 2013,
-      "value": 8642.37380007027,
+      "value": 8641.10943205131,
       "unit": "US$"
     },
     {
@@ -4968,7 +4968,7 @@
       "period": "2014",
       "date": "2014-01-01",
       "year": 2014,
-      "value": 7101.15006382986,
+      "value": 7097.62616991721,
       "unit": "US$"
     },
     {
@@ -4981,7 +4981,7 @@
       "period": "2015",
       "date": "2015-01-01",
       "year": 2015,
-      "value": 4096.61989137473,
+      "value": 4098.11025777847,
       "unit": "US$"
     },
     {
@@ -4994,7 +4994,7 @@
       "period": "2016",
       "date": "2016-01-01",
       "year": 2016,
-      "value": 3671.23004093383,
+      "value": 3669.44384077494,
       "unit": "US$"
     },
     {
@@ -5007,7 +5007,7 @@
       "period": "2017",
       "date": "2017-01-01",
       "year": 2017,
-      "value": 3791.63262049576,
+      "value": 3795.15047166359,
       "unit": "US$"
     },
     {
