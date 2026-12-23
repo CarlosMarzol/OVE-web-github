@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "dataset_generated_at": "2026-12-22T20:29:35Z",
+  "dataset_generated_at": "2026-12-23T20:15:52Z",
   "indicators": {
     "pib": {
       "id": "pib_real_bcv",
@@ -12231,9 +12231,9 @@
       "catalog": "/assets/data/fred/catalog/fred-catalog.json"
     },
     "ine": {
-      "value": 35,
+      "value": 34,
       "label": "recursos catalogados",
-      "captured_at": "2026-12-16",
+      "captured_at": "2026-12-23",
       "catalog": "/assets/data/ine/catalog/ine-catalog.json"
     },
     "cepal": {
@@ -12249,5 +12249,5 @@
       "catalog": "/assets/data/unctad/catalog/unctad-catalog.json"
     }
   },
-  "version": "c6a05d1127f246c7"
+  "version": "fa85dbc42d21cd6c"
 }
