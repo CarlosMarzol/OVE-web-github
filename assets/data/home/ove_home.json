@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "dataset_generated_at": "2026-12-23T20:15:52Z",
+  "dataset_generated_at": "2026-12-24T19:39:03Z",
   "indicators": {
     "pib": {
       "id": "pib_real_bcv",
@@ -12219,9 +12219,9 @@
       "catalog": "/assets/data/imf/catalog/imf-catalog.json"
     },
     "ilo": {
-      "value": 1105386,
+      "value": 1105388,
       "label": "registros",
-      "captured_at": "2026-12-17",
+      "captured_at": "2026-12-24",
       "catalog": "/assets/data/ilo/catalog/ilo-catalog.json"
     },
     "fred": {
@@ -12249,5 +12249,5 @@
       "catalog": "/assets/data/unctad/catalog/unctad-catalog.json"
     }
   },
-  "version": "fa85dbc42d21cd6c"
+  "version": "dd6e434f271df824"
 }
