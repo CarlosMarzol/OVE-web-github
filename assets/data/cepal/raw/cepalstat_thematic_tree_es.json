@@ -3,11 +3,11 @@
     "name": "uneclac cepalstat api",
     "version": "2.0.0",
     "success": true,
-    "machine": "p1",
+    "machine": "p3",
     "context": "public",
     "code": 200,
     "message": "",
-    "timestamp": 1797459287
+    "timestamp": 1798311405
   },
   "body": {
     "name": "Clasificación temática general",
@@ -6796,6 +6796,11 @@
                         "area_id": 1975,
                         "children": [
                           {
+                            "name": "Total de aguas residuales generadas (millones de m3 / año) EN_WWT_GEN",
+                            "order": 0,
+                            "indicator_id": 4345
+                          },
+                          {
                             "name": "Total de aguas residuales tratadas (millones de m3/ año) EN_WWT_TREAT",
                             "order": 0,
                             "indicator_id": 4344
@@ -6804,11 +6809,6 @@
                             "name": "Proporción de aguas residuales tratadas, por actividad y localización (%) EN_WWT_TREATR",
                             "order": 0,
                             "indicator_id": 4346
-                          },
-                          {
-                            "name": "Total de aguas residuales generadas (millones de m3 / año) EN_WWT_GEN",
-                            "order": 0,
-                            "indicator_id": 4345
                           },
                           {
                             "name": "Total de aguas residuales tratadas de forma segura (millones de m3/año) EN_WWT_TREAT_SF",
@@ -13849,22 +13849,22 @@
                         "indicator_id": 3251
                       },
                       {
-                        "name": "Personas usuarias de Internet por zona geográfica, países seleccionados de América Latina y el Caribe, 2000 a 2022",
+                        "name": "Personas usuarias de Internet por zona geográfica, países seleccionados de América Latina y el Caribe",
                         "order": 20,
                         "indicator_id": 4945
                       },
                       {
-                        "name": "Personas usuarias de Internet por quintil de ingreso, países seleccionados América Latina y el Caribe, 2000 a 2022",
+                        "name": "Personas usuarias de Internet por quintil de ingreso, países seleccionados América Latina y el Caribe",
                         "order": 30,
                         "indicator_id": 4053
                       },
                       {
-                        "name": "Personas usuarias de Internet por grupo etario, países seleccionados América Latina y el Caribe, 2000 a 2022",
+                        "name": "Personas usuarias de Internet por grupo etario, países seleccionados América Latina y el Caribe",
                         "order": 40,
                         "indicator_id": 4987
                       },
                       {
-                        "name": "Personas usuarias de Internet por sexo, países seleccionados América Latina y el Caribe, 2000 a 2022.",
+                        "name": "Personas usuarias de Internet por sexo, países seleccionados América Latina y el Caribe",
                         "order": 50,
                         "indicator_id": 5399
                       },
@@ -14167,6 +14167,26 @@
                         "name": "Tráfico web por categoría, países seleccionados América Latina, 2019 a 2023",
                         "order": 930,
                         "indicator_id": 5428
+                      },
+                      {
+                        "name": "Publicaciones en IA, América Latina y el Caribe",
+                        "order": 940,
+                        "indicator_id": 5875
+                      },
+                      {
+                        "name": "Publicaciones en IA por millón de habitantes, América Latina y el Caribe",
+                        "order": 950,
+                        "indicator_id": 5876
+                      },
+                      {
+                        "name": "Promedio de investigadores activos en IA en América Latina y el Caribe",
+                        "order": 960,
+                        "indicator_id": 5877
+                      },
+                      {
+                        "name": "Investigadores activos en IA por millón de habitantes, América Latina y el Caribe",
+                        "order": 970,
+                        "indicator_id": 5878
                       }
                     ]
                   }
@@ -15423,9 +15443,9 @@
     ]
   },
   "footer": {
-    "records": 2879,
-    "elapsed_time": "3.52061",
-    "ip": "3.42.157.123",
+    "records": 2883,
+    "elapsed_time": "3.56044",
+    "ip": "128.85.190.196",
     "query": "http://api-cepalstat.cepal.org/cepalstat/api/v1/thematic-tree?lang=es&format=json"
   }
 }

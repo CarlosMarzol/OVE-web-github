@@ -1,9 +1,9 @@
 ﻿tema_ove,indicadores_o_recursos
 Agricultura y medio ambiente,258
-Ciencia y tecnología,95
+Ciencia y tecnología,99
 Demografía y población,763
-Economía,453
-"Industria, energía y construcción",185
+Economía,454
+"Industria, energía y construcción",184
 Mercado laboral,824
 Servicios,98
 Nivel y condiciones de vida (IPC),633
@@ -16,17 +16,17 @@ Agricultura y medio ambiente,Agua,84
 Agricultura y medio ambiente,Residuos y protección ambiental,8
 Agricultura y medio ambiente,Cuentas ambientales,7
 Agricultura y medio ambiente,Otras operaciones medioambientales,125
-Ciencia y tecnología,Investigación y desarrollo,12
+Ciencia y tecnología,Investigación y desarrollo,8
 Ciencia y tecnología,Innovación empresarial,34
-Ciencia y tecnología,Conectividad y capacidades digitales,49
+Ciencia y tecnología,Conectividad y capacidades digitales,57
 Demografía y población,Población,681
 Demografía y población,Natalidad y mortalidad,67
 Demografía y población,Migración y movilidad,15
-Economía,Actividad económica,25
+Economía,Actividad económica,26
 Economía,Precios e inflación,66
 Economía,Sector externo y finanzas,362
 "Industria, energía y construcción",Industria manufacturera,14
-"Industria, energía y construcción",Energía e hidrocarburos,160
+"Industria, energía y construcción",Energía e hidrocarburos,159
 "Industria, energía y construcción",Construcción e infraestructura,11
 Mercado laboral,Empleo y desempleo,470
 Mercado laboral,Ingresos laborales,196
@@ -45,7 +45,7 @@ Estadísticas experimentales,Datos geoespaciales,0
 Estadísticas experimentales,Modelos y nowcasting,0
 
 fuente,indicadores_o_recursos
-CEPALSTAT - CEPAL,2076
+CEPALSTAT - CEPAL,2080
 OIT - ILOSTAT,763
 FRED - Federal Reserve Bank of St. Louis,407
 UNCTADstat - UNCTAD,99
@@ -55,7 +55,7 @@ INE Venezuela,34
 Banco Central de Venezuela,15
 OVE - Indicadores clave,6
 
-clasificaciones_baja_confianza,20
+clasificaciones_baja_confianza,21
 subareas_baja_confianza,0
 indicadores_traducidos,471
 indicadores_pendientes_traduccion,69
