@@ -5,7 +5,8 @@
   "trailingSlash": false,
   "functions": {
     "api/indicator-excel.js": {
-      "includeFiles": "assets/data/**"
+      "includeFiles": "assets/data/**",
+      "maxDuration": 15
     }
   },
   "crons": [

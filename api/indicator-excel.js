@@ -5,6 +5,26 @@ import zlib from "node:zlib";
 const ROOT = process.cwd();
 const INVENTORY_PATH = path.join(ROOT, "assets/data/inventario-indicadores/inventario_indicadores_ove_web.json");
 
+// Cachés en memoria por instancia: el inventario (3,1 MB) y los CSV de
+// fuente se parseaban enteros en cada invocación, y los 404 no se
+// cacheaban. Eso disparó el consumo de CPU en Vercel (pausa Hobby
+// hasta el 4-1-2027). Los datos solo cambian al redesplegar, y cada
+// despliegue arranca instancias nuevas, así que cachear es seguro.
+let inventoryIndex = null;
+let lastParsedCsv = { key: null, rows: null };
+const workbookCache = new Map();
+const WORKBOOK_CACHE_MAX = 50;
+const NOT_FOUND_CACHE = "public, max-age=3600, s-maxage=86400";
+const DOWNLOAD_CACHE = "public, max-age=3600, s-maxage=604800, stale-while-revalidate=86400";
+
+function recordById(id) {
+  if (!inventoryIndex) {
+    const inventory = JSON.parse(fs.readFileSync(INVENTORY_PATH, "utf8"));
+    inventoryIndex = new Map((inventory.records || []).map(item => [item.download_id, item]));
+  }
+  return inventoryIndex.get(id);
+}
+
 const SOURCE_FILES = {
   "Banco Mundial - WDI": { pathFromRecord: true, codeField: "Código indicador", delimiter: ";" },
   "FMI - World Economic Outlook": { path: "assets/data/imf/csv/ove_fmi_weo_venezuela.csv", codeField: "Código indicador", delimiter: ";" },
@@ -97,10 +117,14 @@ function parseDelimited(text, delimiter) {
 }
 
 function readRows(assetPath, delimiter) {
+  const key = `${assetPath}|${delimiter}`;
+  if (lastParsedCsv.key === key) return lastParsedCsv.rows;
   const fullPath = path.join(ROOT, assetPath);
   const buffer = fs.readFileSync(fullPath);
   const text = assetPath.endsWith(".gz") ? zlib.gunzipSync(buffer).toString("utf8") : buffer.toString("utf8");
-  return parseDelimited(text.replace(/^\uFEFF/, ""), delimiter);
+  const rows = parseDelimited(text.replace(/^\uFEFF/, ""), delimiter);
+  lastParsedCsv = { key, rows };
+  return rows;
 }
 
 function hasValue(row) {
@@ -225,12 +249,25 @@ export default async function handler(request, response) {
   const id = clean(request.query?.id);
   if (!id) return response.status(400).json({ ok: false, error: "MISSING_ID" });
 
-  const inventory = JSON.parse(fs.readFileSync(INVENTORY_PATH, "utf8"));
-  const record = (inventory.records || []).find(item => item.download_id === id);
-  if (!record) return response.status(404).json({ ok: false, error: "INDICATOR_NOT_FOUND" });
+  const cached = workbookCache.get(id);
+  if (cached) {
+    response.setHeader("Content-Type", "application/vnd.ms-excel; charset=utf-8");
+    response.setHeader("Content-Disposition", `attachment; filename="${cached.filename}.xls"`);
+    response.setHeader("Cache-Control", DOWNLOAD_CACHE);
+    return response.status(200).send(cached.html);
+  }
+
+  const record = recordById(id);
+  if (!record) {
+    response.setHeader("Cache-Control", NOT_FOUND_CACHE);
+    return response.status(404).json({ ok: false, error: "INDICATOR_NOT_FOUND" });
+  }
 
   const rows = rowsFor(record);
-  if (!rows.length) return response.status(404).json({ ok: false, error: "NO_NORMALIZED_DATA" });
+  if (!rows.length) {
+    response.setHeader("Cache-Control", NOT_FOUND_CACHE);
+    return response.status(404).json({ ok: false, error: "NO_NORMALIZED_DATA" });
+  }
 
   const filename = [
     "ove",
@@ -240,8 +277,14 @@ export default async function handler(request, response) {
     filenamePart(record.codigo || record.indicador)
   ].join("_");
 
+  const html = workbookHtml(record, rows);
+  if (workbookCache.size >= WORKBOOK_CACHE_MAX) {
+    workbookCache.delete(workbookCache.keys().next().value);
+  }
+  workbookCache.set(id, { filename, html });
+
   response.setHeader("Content-Type", "application/vnd.ms-excel; charset=utf-8");
   response.setHeader("Content-Disposition", `attachment; filename="${filename}.xls"`);
-  response.setHeader("Cache-Control", "public, max-age=3600, s-maxage=86400");
-  return response.status(200).send(workbookHtml(record, rows));
+  response.setHeader("Cache-Control", DOWNLOAD_CACHE);
+  return response.status(200).send(html);
 }
